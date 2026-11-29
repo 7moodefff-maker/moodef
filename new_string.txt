@@ -1,0 +1,1 @@
+<span class="market-category" '+(x.category==='مستعمل'?'data-condition="used"':x.category==='جديد'?'data-condition="new"':'')+'>'+esc(x.category)+'</span><span class="market-category">'+(x.status==='sold'?'ØªÙ… Ø§Ù„Ø¨ÙŠØ¹':'Ù…ØªÙˆÙ Ø±')+'</span>
